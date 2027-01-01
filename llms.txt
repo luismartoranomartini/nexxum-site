@@ -1,0 +1,31 @@
+# Nexxum
+
+> Empresa de Bauru/SP que desenvolve sites, páginas de venda, lojas virtuais e sistemas web sob medida, com manutenção e suporte.
+
+Contato: contato@nexxum.co | WhatsApp (14) 98110-2462
+
+## Serviços
+
+- [Serviços de desenvolvimento web](https://nexxum.co/servicos/): Sites institucionais, páginas de venda, sistemas web sob medida e manutenção. Conheça os serviços da Nexxum.
+- [Criação de sites e landing pages em Bauru](https://nexxum.co/desenvolvimento-de-sites-e-landing-pages/): Criação de sites institucionais e landing pages responsivos, rápidos e preparados para mecanismos de busca.
+- [Desenvolvimento de sistemas web sob medida](https://nexxum.co/sistemas-web/): Sistemas web para cadastros, agendamentos, painéis e controles internos, desenvolvidos conforme o processo da sua empresa.
+- [Criação de loja virtual em Bauru/SP](https://nexxum.co/loja-virtual/): Criação de lojas virtuais em WooCommerce ou Nuvemshop, com catálogo, pagamento, frete e layout responsivo.
+- [Manutenção de sites e sistemas web](https://nexxum.co/manutencao-e-suporte/): Manutenção de sites e sistemas: correções, atualizações, cópias de segurança e melhorias contínuas.
+
+## Empresa
+
+- [Portfólio de sites, sistemas e apps](https://nexxum.co/portfolio/): Sistemas web, aplicativos e sites sob medida desenvolvidos pela Nexxum, de Bauru/SP, com estudos de caso.
+- [Sobre a Nexxum](https://nexxum.co/sobre-nos/): Conheça a Nexxum, empresa de Bauru/SP dedicada ao desenvolvimento de sites e sistemas web.
+- [Contato e orçamento](https://nexxum.co/contato/): Solicite um orçamento de site ou sistema web. Atendimento por WhatsApp e e-mail, Bauru/SP.
+
+## Artigos
+
+- [Blog sobre sites e sistemas web](https://nexxum.co/blog-da-nexxum/): Artigos sobre criação de sites, desempenho e sistemas web.
+- [Site institucional ou página de venda: qual escolher?](https://nexxum.co/blog-da-nexxum/site-institucional-ou-pagina-de-venda/): Entenda a diferença entre site institucional e página de venda e quando usar cada formato.
+- [Site responsivo e desempenho: o que verificar](https://nexxum.co/blog-da-nexxum/site-responsivo-e-core-web-vitals/): Indexação pela versão móvel e as três métricas Core Web Vitals do Google.
+- [Quando trocar planilhas por um sistema web](https://nexxum.co/blog-da-nexxum/quando-trocar-planilhas-por-sistema-web/): Sinais de que um controle em planilhas pode se beneficiar de um sistema web sob medida.
+
+## Optional
+
+- [Política de Privacidade](https://nexxum.co/politica-de-privacidade/): Como a Nexxum trata dados pessoais neste site.
+- [Declaração de Acessibilidade](https://nexxum.co/declaracao-de-acessibilidade/): Recursos de acessibilidade do site da Nexxum e canal para relatar barreiras.
